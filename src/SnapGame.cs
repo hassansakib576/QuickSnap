@@ -84,6 +84,7 @@ namespace CardGames
             Snap myGame = new Snap();
 
             //Run the game loop
+			//This is my code
             while (false == SwinGame.WindowCloseRequested())
             {
                 HandleUserInput(myGame);
