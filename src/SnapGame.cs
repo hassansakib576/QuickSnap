@@ -77,7 +77,13 @@ namespace CardGames
             //Open the game window
             SwinGame.OpenGraphicsWindow("Snap!", 860, 500);
 
+<<<<<<< HEAD
             //Load the card images and set their cell details
+=======
+			//Load the card images and set their cell details
+			// Changes should be made
+		
+>>>>>>> add-player-hit
             LoadResources();
 
             // Create the game!
